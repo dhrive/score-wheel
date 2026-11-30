@@ -1,7 +1,7 @@
 // Network first, falling back to the cache, so updates show straight away
 // but the app still opens with no signal.
-const CACHE = 'scorewheel-v1';
-const ASSETS = ['./', './index.html', './manifest.json'];
+const CACHE = 'scorewheel-v2';
+const ASSETS = ['./', './index.html', './manifest.json', './app.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
